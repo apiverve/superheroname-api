@@ -1,6 +1,6 @@
 name: apiverve_superheroname
 description: "Generate unique superhero names using dynamic templates and word combinations."
-version: 1.2.7
+version: 1.2.8
 homepage: https://apiverve.com/marketplace/superheroname?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/superheroname-api/tree/main/dart
 
